@@ -1,0 +1,193 @@
+I0102 15:15:28.482820  204833 options.go:228] external host was not specified, using 192.168.1.9
+I0102 15:15:28.487926  204833 server.go:179] Version: v1.31.7
+I0102 15:15:28.489075  204833 server.go:181] "Golang settings" GOGC="" GOMAXPROCS="" GOTRACEBACK=""
+I0102 15:15:29.073951  204833 shared_informer.go:313] Waiting for caches to sync for *generic.policySource[*k8s.io/api/admissionregistration/v1.ValidatingAdmissionPolicy,*k8s.io/api/admissionregistration/v1.ValidatingAdmissionPolicyBinding,k8s.io/apiserver/pkg/admission/plugin/policy/validating.Validator]
+I0102 15:15:29.078447  204833 plugins.go:157] Loaded 10 mutating admission controller(s) successfully in the following order: NamespaceLifecycle,LimitRanger,TaintNodesByCondition,Priority,DefaultTolerationSeconds,DefaultStorageClass,StorageObjectInUseProtection,RuntimeClass,DefaultIngressClass,MutatingAdmissionWebhook.
+I0102 15:15:29.078500  204833 plugins.go:160] Loaded 12 validating admission controller(s) successfully in the following order: LimitRanger,PodSecurity,Priority,PersistentVolumeClaimResize,RuntimeClass,CertificateApproval,CertificateSigning,ClusterTrustBundleAttest,CertificateSubjectRestriction,ValidatingAdmissionPolicy,ValidatingAdmissionWebhook,ResourceQuota.
+I0102 15:15:29.078866  204833 instance.go:232] Using reconciler: lease
+I0102 15:15:29.089112  204833 handler.go:286] Adding GroupVersion apiextensions.k8s.io v1 to ResourceManager
+W0102 15:15:29.089160  204833 genericapiserver.go:797] Skipping API apiextensions.k8s.io/v1beta1 because it has no resources.
+I0102 15:15:29.145117  204833 handler.go:286] Adding GroupVersion  v1 to ResourceManager
+I0102 15:15:29.145441  204833 apis.go:105] API group "internal.apiserver.k8s.io" is not enabled, skipping.
+I0102 15:15:29.184760  204833 apis.go:105] API group "storagemigration.k8s.io" is not enabled, skipping.
+I0102 15:15:29.225147  204833 apis.go:105] API group "resource.k8s.io" is not enabled, skipping.
+I0102 15:15:29.239545  204833 handler.go:286] Adding GroupVersion authentication.k8s.io v1 to ResourceManager
+W0102 15:15:29.239605  204833 genericapiserver.go:797] Skipping API authentication.k8s.io/v1beta1 because it has no resources.
+W0102 15:15:29.239615  204833 genericapiserver.go:797] Skipping API authentication.k8s.io/v1alpha1 because it has no resources.
+I0102 15:15:29.240150  204833 handler.go:286] Adding GroupVersion authorization.k8s.io v1 to ResourceManager
+W0102 15:15:29.240159  204833 genericapiserver.go:797] Skipping API authorization.k8s.io/v1beta1 because it has no resources.
+I0102 15:15:29.241042  204833 handler.go:286] Adding GroupVersion autoscaling v2 to ResourceManager
+I0102 15:15:29.241747  204833 handler.go:286] Adding GroupVersion autoscaling v1 to ResourceManager
+W0102 15:15:29.241755  204833 genericapiserver.go:797] Skipping API autoscaling/v2beta1 because it has no resources.
+W0102 15:15:29.241761  204833 genericapiserver.go:797] Skipping API autoscaling/v2beta2 because it has no resources.
+I0102 15:15:29.243160  204833 handler.go:286] Adding GroupVersion batch v1 to ResourceManager
+W0102 15:15:29.243174  204833 genericapiserver.go:797] Skipping API batch/v1beta1 because it has no resources.
+I0102 15:15:29.244064  204833 handler.go:286] Adding GroupVersion certificates.k8s.io v1 to ResourceManager
+W0102 15:15:29.244075  204833 genericapiserver.go:797] Skipping API certificates.k8s.io/v1beta1 because it has no resources.
+W0102 15:15:29.244082  204833 genericapiserver.go:797] Skipping API certificates.k8s.io/v1alpha1 because it has no resources.
+I0102 15:15:29.244668  204833 handler.go:286] Adding GroupVersion coordination.k8s.io v1 to ResourceManager
+W0102 15:15:29.244676  204833 genericapiserver.go:797] Skipping API coordination.k8s.io/v1beta1 because it has no resources.
+W0102 15:15:29.244687  204833 genericapiserver.go:797] Skipping API coordination.k8s.io/v1alpha1 because it has no resources.
+I0102 15:15:29.245316  204833 handler.go:286] Adding GroupVersion discovery.k8s.io v1 to ResourceManager
+W0102 15:15:29.245328  204833 genericapiserver.go:797] Skipping API discovery.k8s.io/v1beta1 because it has no resources.
+I0102 15:15:29.246994  204833 handler.go:286] Adding GroupVersion networking.k8s.io v1 to ResourceManager
+W0102 15:15:29.247029  204833 genericapiserver.go:797] Skipping API networking.k8s.io/v1beta1 because it has no resources.
+W0102 15:15:29.247042  204833 genericapiserver.go:797] Skipping API networking.k8s.io/v1alpha1 because it has no resources.
+I0102 15:15:29.247493  204833 handler.go:286] Adding GroupVersion node.k8s.io v1 to ResourceManager
+W0102 15:15:29.247501  204833 genericapiserver.go:797] Skipping API node.k8s.io/v1beta1 because it has no resources.
+W0102 15:15:29.247506  204833 genericapiserver.go:797] Skipping API node.k8s.io/v1alpha1 because it has no resources.
+I0102 15:15:29.248386  204833 handler.go:286] Adding GroupVersion policy v1 to ResourceManager
+W0102 15:15:29.248396  204833 genericapiserver.go:797] Skipping API policy/v1beta1 because it has no resources.
+I0102 15:15:29.252150  204833 handler.go:286] Adding GroupVersion rbac.authorization.k8s.io v1 to ResourceManager
+W0102 15:15:29.252201  204833 genericapiserver.go:797] Skipping API rbac.authorization.k8s.io/v1beta1 because it has no resources.
+W0102 15:15:29.252216  204833 genericapiserver.go:797] Skipping API rbac.authorization.k8s.io/v1alpha1 because it has no resources.
+I0102 15:15:29.253316  204833 handler.go:286] Adding GroupVersion scheduling.k8s.io v1 to ResourceManager
+W0102 15:15:29.253360  204833 genericapiserver.go:797] Skipping API scheduling.k8s.io/v1beta1 because it has no resources.
+W0102 15:15:29.253373  204833 genericapiserver.go:797] Skipping API scheduling.k8s.io/v1alpha1 because it has no resources.
+I0102 15:15:29.258449  204833 handler.go:286] Adding GroupVersion storage.k8s.io v1 to ResourceManager
+W0102 15:15:29.258511  204833 genericapiserver.go:797] Skipping API storage.k8s.io/v1beta1 because it has no resources.
+W0102 15:15:29.258525  204833 genericapiserver.go:797] Skipping API storage.k8s.io/v1alpha1 because it has no resources.
+I0102 15:15:29.259919  204833 handler.go:286] Adding GroupVersion flowcontrol.apiserver.k8s.io v1 to ResourceManager
+I0102 15:15:29.261216  204833 handler.go:286] Adding GroupVersion flowcontrol.apiserver.k8s.io v1beta3 to ResourceManager
+W0102 15:15:29.261246  204833 genericapiserver.go:797] Skipping API flowcontrol.apiserver.k8s.io/v1beta2 because it has no resources.
+W0102 15:15:29.261257  204833 genericapiserver.go:797] Skipping API flowcontrol.apiserver.k8s.io/v1beta1 because it has no resources.
+I0102 15:15:29.265517  204833 handler.go:286] Adding GroupVersion apps v1 to ResourceManager
+W0102 15:15:29.265558  204833 genericapiserver.go:797] Skipping API apps/v1beta2 because it has no resources.
+W0102 15:15:29.265572  204833 genericapiserver.go:797] Skipping API apps/v1beta1 because it has no resources.
+I0102 15:15:29.267679  204833 handler.go:286] Adding GroupVersion admissionregistration.k8s.io v1 to ResourceManager
+W0102 15:15:29.267704  204833 genericapiserver.go:797] Skipping API admissionregistration.k8s.io/v1beta1 because it has no resources.
+W0102 15:15:29.267714  204833 genericapiserver.go:797] Skipping API admissionregistration.k8s.io/v1alpha1 because it has no resources.
+I0102 15:15:29.268373  204833 handler.go:286] Adding GroupVersion events.k8s.io v1 to ResourceManager
+W0102 15:15:29.268388  204833 genericapiserver.go:797] Skipping API events.k8s.io/v1beta1 because it has no resources.
+I0102 15:15:29.273895  204833 handler.go:286] Adding GroupVersion apiregistration.k8s.io v1 to ResourceManager
+W0102 15:15:29.273934  204833 genericapiserver.go:797] Skipping API apiregistration.k8s.io/v1beta1 because it has no resources.
+I0102 15:15:29.764102  204833 dynamic_cafile_content.go:161] "Starting controller" name="client-ca-bundle::/tmp/k8s_test_framework_3899470808/client-cert-auth-ca.crt"
+I0102 15:15:29.764274  204833 dynamic_serving_content.go:135] "Starting controller" name="serving-cert::/tmp/k8s_test_framework_3899470808/apiserver.crt::/tmp/k8s_test_framework_3899470808/apiserver.key"
+I0102 15:15:29.764571  204833 secure_serving.go:213] Serving securely on 127.0.0.1:42929
+I0102 15:15:29.764633  204833 tlsconfig.go:243] "Starting DynamicServingCertificateController"
+I0102 15:15:29.764697  204833 controller.go:78] Starting OpenAPI AggregationController
+I0102 15:15:29.764712  204833 system_namespaces_controller.go:66] Starting system namespaces controller
+I0102 15:15:29.764777  204833 aggregator.go:169] waiting for initial CRD sync...
+I0102 15:15:29.764729  204833 local_available_controller.go:156] Starting LocalAvailability controller
+I0102 15:15:29.764808  204833 gc_controller.go:78] Starting apiserver lease garbage collector
+I0102 15:15:29.764835  204833 apiservice_controller.go:100] Starting APIServiceRegistrationController
+I0102 15:15:29.764856  204833 cache.go:32] Waiting for caches to sync for APIServiceRegistrationController controller
+I0102 15:15:29.764871  204833 remote_available_controller.go:433] Starting RemoteAvailability controller
+I0102 15:15:29.764885  204833 cache.go:32] Waiting for caches to sync for RemoteAvailability controller
+I0102 15:15:29.764812  204833 cache.go:32] Waiting for caches to sync for LocalAvailability controller
+I0102 15:15:29.764815  204833 crdregistration_controller.go:115] Starting crd-autoregister controller
+I0102 15:15:29.764927  204833 shared_informer.go:313] Waiting for caches to sync for crd-autoregister
+I0102 15:15:29.764950  204833 controller.go:80] Starting OpenAPI V3 AggregationController
+I0102 15:15:29.765050  204833 apf_controller.go:377] Starting API Priority and Fairness config controller
+I0102 15:15:29.765123  204833 controller.go:119] Starting legacy_token_tracking_controller
+I0102 15:15:29.765136  204833 shared_informer.go:313] Waiting for caches to sync for configmaps
+I0102 15:15:29.765226  204833 cluster_authentication_trust_controller.go:443] Starting cluster_authentication_trust_controller controller
+I0102 15:15:29.765249  204833 shared_informer.go:313] Waiting for caches to sync for cluster_authentication_trust_controller
+I0102 15:15:29.765298  204833 dynamic_cafile_content.go:161] "Starting controller" name="client-ca-bundle::/tmp/k8s_test_framework_3899470808/client-cert-auth-ca.crt"
+I0102 15:15:29.765415  204833 customresource_discovery_controller.go:292] Starting DiscoveryController
+I0102 15:15:29.765480  204833 controller.go:142] Starting OpenAPI controller
+I0102 15:15:29.765518  204833 controller.go:90] Starting OpenAPI V3 controller
+I0102 15:15:29.765541  204833 naming_controller.go:294] Starting NamingConditionController
+I0102 15:15:29.765567  204833 establishing_controller.go:81] Starting EstablishingController
+I0102 15:15:29.765595  204833 nonstructuralschema_controller.go:195] Starting NonStructuralSchemaConditionController
+I0102 15:15:29.765614  204833 apiapproval_controller.go:189] Starting KubernetesAPIApprovalPolicyConformantConditionController
+I0102 15:15:29.765644  204833 crd_finalizer.go:269] Starting CRDFinalizer
+E0102 15:15:29.842425  204833 controller.go:145] "Failed to ensure lease exists, will retry" err="namespaces \"kube-system\" not found" interval="200ms"
+I0102 15:15:29.865540  204833 apf_controller.go:382] Running API Priority and Fairness config worker
+I0102 15:15:29.865597  204833 apf_controller.go:385] Running API Priority and Fairness periodic rebalancing process
+I0102 15:15:29.865674  204833 shared_informer.go:320] Caches are synced for crd-autoregister
+I0102 15:15:29.865569  204833 cache.go:39] Caches are synced for LocalAvailability controller
+I0102 15:15:29.865706  204833 shared_informer.go:320] Caches are synced for cluster_authentication_trust_controller
+I0102 15:15:29.865762  204833 aggregator.go:171] initial CRD sync complete...
+I0102 15:15:29.865817  204833 autoregister_controller.go:144] Starting autoregister controller
+I0102 15:15:29.865829  204833 cache.go:32] Waiting for caches to sync for autoregister controller
+I0102 15:15:29.865843  204833 cache.go:39] Caches are synced for autoregister controller
+I0102 15:15:29.865803  204833 cache.go:39] Caches are synced for RemoteAvailability controller
+I0102 15:15:29.866127  204833 cache.go:39] Caches are synced for APIServiceRegistrationController controller
+I0102 15:15:29.866148  204833 shared_informer.go:320] Caches are synced for configmaps
+I0102 15:15:29.866182  204833 handler_discovery.go:450] Starting ResourceDiscoveryManager
+I0102 15:15:29.874670  204833 shared_informer.go:320] Caches are synced for *generic.policySource[*k8s.io/api/admissionregistration/v1.ValidatingAdmissionPolicy,*k8s.io/api/admissionregistration/v1.ValidatingAdmissionPolicyBinding,k8s.io/apiserver/pkg/admission/plugin/policy/validating.Validator]
+I0102 15:15:29.874721  204833 policy_source.go:224] refreshing policies
+E0102 15:15:29.923692  204833 controller.go:148] "Unhandled Error" err="while syncing ConfigMap \"kube-system/kube-apiserver-legacy-service-account-token-tracking\", err: namespaces \"kube-system\" not found" logger="UnhandledError"
+I0102 15:15:29.968215  204833 controller.go:615] quota admission added evaluator for: namespaces
+I0102 15:15:30.044766  204833 controller.go:615] quota admission added evaluator for: leases.coordination.k8s.io
+I0102 15:15:30.769426  204833 storage_scheduling.go:95] created PriorityClass system-node-critical with value 2000001000
+I0102 15:15:30.771844  204833 storage_scheduling.go:95] created PriorityClass system-cluster-critical with value 2000000000
+I0102 15:15:30.771868  204833 storage_scheduling.go:111] all system priority classes are created successfully or already exist.
+I0102 15:15:30.948445  204833 controller.go:615] quota admission added evaluator for: roles.rbac.authorization.k8s.io
+I0102 15:15:30.962384  204833 controller.go:615] quota admission added evaluator for: rolebindings.rbac.authorization.k8s.io
+I0102 15:15:31.072409  204833 alloc.go:330] "allocated clusterIPs" service="default/kubernetes" clusterIPs={"IPv4":"10.0.0.1"}
+W0102 15:15:31.074683  204833 lease.go:265] Resetting endpoints for master service "kubernetes" to [192.168.1.9]
+I0102 15:15:31.075476  204833 controller.go:615] quota admission added evaluator for: endpoints
+I0102 15:15:31.077465  204833 controller.go:615] quota admission added evaluator for: endpointslices.discovery.k8s.io
+I0102 15:15:31.144363  204833 handler.go:286] Adding GroupVersion addons.cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.148098  204833 handler.go:286] Adding GroupVersion runtime.cluster.x-k8s.io v1alpha1 to ResourceManager
+I0102 15:15:31.151300  204833 handler.go:286] Adding GroupVersion ipam.cluster.x-k8s.io v1alpha1 to ResourceManager
+I0102 15:15:31.151334  204833 handler.go:286] Adding GroupVersion ipam.cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.179633  204833 handler.go:286] Adding GroupVersion cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.187409  204833 handler.go:286] Adding GroupVersion cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.222427  204833 handler.go:286] Adding GroupVersion cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.226981  204833 handler.go:286] Adding GroupVersion addons.cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.247282  204833 handler.go:286] Adding GroupVersion cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.250763  204833 handler.go:286] Adding GroupVersion ipam.cluster.x-k8s.io v1alpha1 to ResourceManager
+I0102 15:15:31.250815  204833 handler.go:286] Adding GroupVersion ipam.cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.256662  204833 handler.go:286] Adding GroupVersion cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.272753  204833 handler.go:286] Adding GroupVersion cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:31.282022  204833 handler.go:286] Adding GroupVersion cluster.x-k8s.io v1beta1 to ResourceManager
+I0102 15:15:32.076585  204833 handler.go:286] Adding GroupVersion bootstrap.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.092810  204833 handler.go:286] Adding GroupVersion controlplane.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.095203  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.111825  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.199548  204833 handler.go:286] Adding GroupVersion controlplane.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.208303  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.210761  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.224346  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.233149  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.235858  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.246208  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.277382  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.280304  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.285576  204833 handler.go:286] Adding GroupVersion bootstrap.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.289422  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.292613  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:32.301953  204833 handler.go:286] Adding GroupVersion infrastructure.cluster.x-k8s.io v1beta2 to ResourceManager
+I0102 15:15:34.502810  204833 controller.go:615] quota admission added evaluator for: clusters.cluster.x-k8s.io
+I0102 15:15:34.511353  204833 controller.go:615] quota admission added evaluator for: awsclusters.infrastructure.cluster.x-k8s.io
+I0102 15:22:25.768036  204833 controller.go:615] quota admission added evaluator for: awsmachines.infrastructure.cluster.x-k8s.io
+I0102 15:22:25.784881  204833 controller.go:615] quota admission added evaluator for: machines.cluster.x-k8s.io
+I0102 15:40:07.152461  204833 controller.go:128] Shutting down kubernetes service endpoint reconciler
+W0102 15:40:07.154711  204833 lease.go:265] Resetting endpoints for master service "kubernetes" to []
+I0102 15:40:07.158293  204833 controller.go:157] Shutting down quota evaluator
+I0102 15:40:07.158319  204833 controller.go:176] quota evaluator worker shutdown
+I0102 15:40:07.158329  204833 controller.go:176] quota evaluator worker shutdown
+I0102 15:40:07.158335  204833 controller.go:176] quota evaluator worker shutdown
+I0102 15:40:07.158344  204833 controller.go:176] quota evaluator worker shutdown
+I0102 15:40:07.158349  204833 controller.go:176] quota evaluator worker shutdown
+I0102 15:40:07.158350  204833 dynamic_cafile_content.go:175] "Shutting down controller" name="client-ca-bundle::/tmp/k8s_test_framework_3899470808/client-cert-auth-ca.crt"
+I0102 15:40:07.158409  204833 storage_flowcontrol.go:186] APF bootstrap ensurer is exiting
+I0102 15:40:07.158422  204833 remote_available_controller.go:449] Shutting down RemoteAvailability controller
+I0102 15:40:07.158442  204833 cluster_authentication_trust_controller.go:466] Shutting down cluster_authentication_trust_controller controller
+I0102 15:40:07.158447  204833 system_namespaces_controller.go:76] Shutting down system namespaces controller
+I0102 15:40:07.158456  204833 local_available_controller.go:172] Shutting down LocalAvailability controller
+I0102 15:40:07.158465  204833 crdregistration_controller.go:146] Shutting down crd-autoregister controller
+I0102 15:40:07.158477  204833 naming_controller.go:305] Shutting down NamingConditionController
+I0102 15:40:07.158476  204833 dynamic_cafile_content.go:175] "Shutting down controller" name="client-ca-bundle::/tmp/k8s_test_framework_3899470808/client-cert-auth-ca.crt"
+I0102 15:40:07.158510  204833 tlsconfig.go:258] "Shutting down DynamicServingCertificateController"
+I0102 15:40:07.158528  204833 object_count_tracker.go:151] "StorageObjectCountTracker pruner is exiting"
+I0102 15:40:07.158486  204833 controller.go:120] Shutting down OpenAPI V3 controller
+I0102 15:40:07.158571  204833 dynamic_serving_content.go:149] "Shutting down controller" name="serving-cert::/tmp/k8s_test_framework_3899470808/apiserver.crt::/tmp/k8s_test_framework_3899470808/apiserver.key"
+I0102 15:40:07.158409  204833 controller.go:132] Ending legacy_token_tracking_controller
+I0102 15:40:07.158588  204833 controller.go:133] Shutting down legacy_token_tracking_controller
+I0102 15:40:07.158443  204833 autoregister_controller.go:168] Shutting down autoregister controller
+I0102 15:40:07.158490  204833 controller.go:170] Shutting down OpenAPI controller
+I0102 15:40:07.158416  204833 apiservice_controller.go:134] Shutting down APIServiceRegistrationController
+I0102 15:40:07.158494  204833 customresource_discovery_controller.go:328] Shutting down DiscoveryController
+I0102 15:40:07.158499  204833 crd_finalizer.go:281] Shutting down CRDFinalizer
+I0102 15:40:07.158498  204833 controller.go:84] Shutting down OpenAPI AggregationController
+I0102 15:40:07.158503  204833 apiapproval_controller.go:201] Shutting down KubernetesAPIApprovalPolicyConformantConditionController
+I0102 15:40:07.158507  204833 nonstructuralschema_controller.go:207] Shutting down NonStructuralSchemaConditionController
+I0102 15:40:07.158510  204833 establishing_controller.go:92] Shutting down EstablishingController
+I0102 15:40:07.158515  204833 apf_controller.go:389] Shutting down API Priority and Fairness config worker
+I0102 15:40:07.158520  204833 gc_controller.go:91] Shutting down apiserver lease garbage collector
+I0102 15:40:07.158557  204833 secure_serving.go:258] Stopped listening on 127.0.0.1:42929
+I0102 15:40:07.158560  204833 controller.go:86] Shutting down OpenAPI V3 AggregationController
